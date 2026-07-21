@@ -1,0 +1,8 @@
+# Generated report artifacts (regenerate with benchmark_report.py)
+benchmark_results/figures/
+benchmark_results/*.pdf
+benchmark_results/*.tex
+__pycache__/
+*.pyc
+.venv/
+.env

@@ -1,0 +1,4 @@
+# Optional: regenerate PDF tables/figures from benchmark_results/raw/
+matplotlib>=3.8
+reportlab>=4.0
+numpy>=2.2.0
